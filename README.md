@@ -1,5 +1,7 @@
 # EcoClock-rs Web
 
+> 🇫🇷 Français (par défaut) · [🇬🇧 English](README.en.md)
+
 [![CI](https://github.com/Roger364/ecoclock-rs-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Roger364/ecoclock-rs-web/actions/workflows/ci.yml)
 [![Licence MIT](https://img.shields.io/github/license/Roger364/ecoclock-rs-web)](LICENSE)
 
