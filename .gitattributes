@@ -1,0 +1,3 @@
+# Mark generated/vendored so language stats stay honest
+dist/ linguist-vendored
+*.lock linguist-generated
